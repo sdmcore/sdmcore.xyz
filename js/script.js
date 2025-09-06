@@ -13,24 +13,25 @@ $(document).ready(function () {
         // Hero text animation
         anime({
             targets: '.hero-content .animated-element',
-            translateY: [50, 0],
+            translateY: [-50, 0],
             opacity: [0, 1],
             duration: 1500,
             delay: anime.stagger(200),
             easing: 'easeOutQuart'
         });
-
-        // Hero image animation
+        //menu
         anime({
-            targets: '#hero-image',
-            // translateY: [100, 0],
-            scale:[1,2],
-            rotate: [5, 0],
-            opacity: [0, 1],
-            duration: 2000,
-            easing: 'easeOutQuart',
-            delay: 500
+            targets: '.navbar-nav .nav-item,.list-unstyled li',
+            translateX: [-10, 0],
+            delay: anime.stagger(100)
         });
+        // social icons animation
+        anime({
+            targets: '.social-links a',
+            scale: [1.5, 1],
+            delay: anime.stagger(100)
+        });
+
 
         // Service cards animation
         anime({
@@ -60,6 +61,18 @@ $(document).ready(function () {
         });
     }
 
+    // Product cards animation
+    $('.product-card').each(function () {
+        var delay = $(this).data('delay');
+        anime({
+            targets: this,
+            translateY: [50, 0],
+            opacity: [0, 1],
+            duration: 1000,
+            delay: delay,
+            easing: 'easeOutQuart'
+        });
+    });
     // Initialize animations when page loads
     initAnimations();
 
@@ -74,9 +87,10 @@ $(document).ready(function () {
                 anime({
                     targets: this,
                     translateY: [50, 0],
-                    opacity: [0, 1],
+                    // opacity: [0, 1],
                     duration: 1500,
-                    easing: 'easeOutQuart'
+                    easing: 'easeOutQuart',
+                    delay:100,
                 });
             }
         });
