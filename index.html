@@ -1,459 +1,215 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SDM CORE - Mobile Apps,Games & Web Application Development</title>
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <meta name="description" content="SDM Core builds high-performance mobile apps, games, websites, and digital infrastructure.">
+    <title>SDM Core | Digital Development Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="css/style.css">
-
 </head>
-
 <body>
-    <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg text-white fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="#">
-                <img src="./assets/images/circle.svg" width="50" alt="logo">
-                <span class="fw-bold">SDM</span> CORE
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+        <div class="container nav-wrap">
+            <a class="brand" href="#top" aria-label="SDM Core home">
+                <img src="assets/images/logo2.png" alt="">
+                <span>SDM <b>CORE</b></span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+                <span></span><span></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="#"> <i class="fa fa-house"></i> Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#services"><i class="fas fa-laptop-code"></i> Services</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#features"><i class="fas fa-bolt"></i> Features</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#products"><i class="fa-brands fa-product-hunt"></i> Products</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact"><i class="fa-solid fa-address-book"></i> Contact</a>
-                    </li>
-                </ul>
-            </div>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a class="active" href="#top">Home</a>
+                <a href="#services">Services</a>
+                <a href="#approach">Why us</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a class="nav-cta" href="#contact">Start a project <i class="fa-solid fa-arrow-right"></i></a>
         </div>
-    </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <!-- <div class="hero-bg"></div> -->
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6 text-center">
-                    <img src="./assets/images/circle.svg" class="img-fluid " alt="Mobile App Development">
-                </div>
-                <div class="col-lg-6 hero-content">
-                    <h1 class="display-4 fw-bold mb-4 animated-element">Transform The Ideas Into Digital Reality</h1>
-                    <p class="lead mb-4 animated-element">We develop stunning mobile applications, engaging games, and powerful web solutions that drive your business forward.</p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services" class="py-5">
-        <div class="container py-5">
-            <div class="row text-center mb-5">
-                <div class="col-lg-8 mx-auto">
-                    <h2 class="section-title d-inline-block mx-auto">Our Services</h2>
-                    <p class="lead">We offer comprehensive digital solutions to help your business thrive in the digital age.</p>
-                </div>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-4">
-                    <div class="card service-card h-100 p-4">
-                        <div class="service-icon">
-                            <i class="fas fa-mobile-alt"></i>
-                        </div>
-                        <h3>Mobile App Development</h3>
-                        <p>We create native and cross-platform mobile applications for iOS and Android with stunning UI/UX design.</p>
-                        <ul class="list-unstyled">
-                            <li><i class="fas fa-circle text-primary me-2"></i> iOS & Android Development</li>
-                            <li><i class="fas fa-circle text-primary me-2"></i> Flutter</li>
-                            <li><i class="fas fa-circle text-primary me-2"></i> UI/UX Design</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="card service-card h-100 p-4">
-                        <div class="service-icon">
-                            <i class="fas fa-gamepad"></i>
-                        </div>
-                        <h3>Game Development</h3>
-                        <p>From concept to launch, we develop engaging 2D and 3D games for mobile, web, and desktop platforms.</p>
-                        <ul class="list-unstyled">
-                            <li><i class="fa fa-circle text-primary me-2"></i> Mobile Games Development</li>
-                            <li><i class="fas fa-circle text-primary me-2"></i> Unity</li>
-                            <li><i class="fas fa-circle text-primary me-2"></i> Flutter Flame Game Engine</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="card service-card h-100 p-4">
-                        <div class="service-icon">
-                            <i class="fas fa-laptop-code"></i>
-                        </div>
-                        <h3>Web Development</h3>
-                        <p>We build responsive, modern websites and web applications that deliver exceptional user experiences.</p>
-                        <ul class="list-unstyled">
-                            <li><i class="fas fa-circle text-primary me-2"></i> Frontend & Backend</li>
-                            <li><i class="fas fa-circle text-primary me-2"></i> E-commerce Solutions</li>
-                            <li><i class="fas fa-circle text-primary me-2"></i> CMS Development</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="card service-card h-100 p-4">
-                        <div class="service-icon">
-                            <i class="fas fa-globe"></i>
-                        </div>
-                        <h3>Domain Registration</h3>
-                        <p>Secure your online identity with our domain registration services for all popular TLDs.</p>
-                        <ul class="list-unstyled">
-                            <li><i class="fas fa-circle text-primary me-2"></i> .com, .net, .org and more</li>
-                            <li><i class="fas fa-circle text-primary me-2"></i> Domain Transfers</li>
-                            <li><i class="fas fa-circle text-primary me-2"></i> Domain Management</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="card service-card h-100 p-4">
-                        <div class="service-icon">
-                            <i class="fas fa-server"></i>
-                        </div>
-                        <h3>Web Hosting</h3>
-                        <p>Reliable and fast hosting solutions with 99.9% uptime guarantee and 24/7 support.</p>
-                        <ul class="list-unstyled">
-                            <li><i class="fas fa-circle text-primary me-2"></i> Shared & VPS Hosting</li>
-                            <li><i class="fas fa-circle text-primary me-2"></i> SSL Certificates</li>
-                            <li><i class="fas fa-circle text-primary me-2"></i> Email Hosting</li>
-                        </ul>
-                    </div>
-                </div>
-          
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="productss" class="py-5 bg-light">
-        <div class="container py-5">
-            <div class="row text-center">
-                <div class="col-md-3 col-6 mb-4">
-                    <p class="stat-number" data-count="150">0</p>
-                    <p>Projects Completed</p>
-                </div>
-                <div class="col-md-3 col-6 mb-4">
-                    <p class="stat-number" data-count="85">0</p>
-                    <p>Happy Clients</p>
-                </div>
-                <div class="col-md-3 col-6 mb-4">
-                    <p class="stat-number" data-count="12">0</p>
-                    <p>Years Experience</p>
-                </div>
-                <div class="col-md-3 col-6 mb-4">
-                    <p class="stat-number" data-count="20">0</p>
-                    <p>Team Members</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Products Section -->
-    <section id="products" class="py-5 bg-light">
-        <div class="container py-5">
-            <div class="row text-center mb-5">
-                <div class="col-lg-8 mx-auto">
-                    <h2 class="section-title d-inline-block mx-auto">Our Products</h2>
-                    <p class="lead">Check out our latest mobile applications and games that showcase our development expertise.</p>
-                </div>
-            </div>
-
-            <div class="row mb-5">
-                <div class="col-12">
-                    <h3 class="mb-4 text-center">Mobile Games</h3>
-                </div>
-
-                <!-- Game 1 -->
-                <div class="col-md-6 mb-4">
-                    <div class="card product-card" data-delay="0">
-                        <div class="position-relative">
-                            <img src="https://images.unsplash.com/photo-1628126235206-5260b9ea6441?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top product-image" alt="Escape Room Game">
-                            <span class="product-badge game-badge">GAME</span>
-                        </div>
-                        <div class="product-content">
-                            <h4 class="product-title">Escape Room Adventure</h4>
-                            <p class="product-description">An immersive puzzle game with stunning 3D graphics. Solve challenging puzzles to escape from various themed rooms.</p>
-                            <div class="product-meta">
-                                <span class="product-price">$2.99</span>
-                                <div class="product-rating">
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star-half-alt"></i>
-                                    <span class="ms-1">4.5</span>
-                                </div>
-                            </div>
-                        </div>
+    <main>
+        <section class="hero">
+            <div class="hero-grid" aria-hidden="true"></div>
+            <div class="orb orb-one" aria-hidden="true"></div>
+            <div class="orb orb-two" aria-hidden="true"></div>
+            <div class="container hero-layout">
+                <div class="hero-copy reveal">
+                    <p class="eyebrow"><span></span> Software development studio</p>
+                    <h1>Ideas built into<br><em>digital reality.</em></h1>
+                    <p class="hero-lead">We design and engineer fast, thoughtful mobile apps, games, and web experiences that move your business forward.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#services">Explore services <i class="fa-solid fa-arrow-down"></i></a>
+                        <a class="text-link" href="#contact">Talk to our team <i class="fa-solid fa-arrow-right"></i></a>
                     </div>
                 </div>
 
-                <!-- Game 2 -->
-                <div class="col-md-6 mb-4">
-                    <div class="card product-card" data-delay="200">
-                        <div class="position-relative">
-                            <img src="https://plus.unsplash.com/premium_photo-1734385170884-deec97eda977?q=80&w=2064&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top product-image" alt="Space Runners Game">
-                            <span class="product-badge game-badge">GAME</span>
-                        </div>
-                        <div class="product-content">
-                            <h4 class="product-title">Space Runners</h4>
-                            <p class="product-description">Endless runner set in space with stunning visuals. Collect power-ups, avoid obstacles, and compete with friends for high scores.</p>
-                            <div class="product-meta">
-                                <span class="product-price">Free (In-app purchases)</span>
-                                <div class="product-rating">
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="far fa-star"></i>
-                                    <span class="ms-1">4.0</span>
-                                </div>
-                            </div>
-                        </div>
+                <div class="hero-visual reveal" data-delay="150">
+                    <div class="visual-ring ring-one"></div>
+                    <div class="visual-ring ring-two"></div>
+                    <div class="logo-stage">
+                        <div class="stage-glow"></div>
+                        <img src="assets/images/logo.jpg" alt="SDM Core">
+                    </div>
+                    <div class="floating-chip chip-top">
+                        <i class="fa-solid fa-code"></i>
+                        <div><b>Clean code</b><small>Built to scale</small></div>
+                    </div>
+                    <div class="floating-chip chip-bottom">
+                        <i class="fa-solid fa-bolt"></i>
+                        <div><b>Fast delivery</b><small>Quality focused</small></div>
                     </div>
                 </div>
             </div>
+        </section>
 
-            <div class="row">
-                <div class="col-12">
-                    <h3 class="mb-4 text-center">Mobile Applications</h3>
+        <section class="marquee" aria-label="Our expertise">
+            <div class="marquee-track">
+                <span>Mobile apps</span><i></i><span>Web experiences</span><i></i><span>Game development</span><i></i><span>Cloud hosting</span><i></i>
+                <span>Mobile apps</span><i></i><span>Web experiences</span><i></i><span>Game development</span><i></i><span>Cloud hosting</span><i></i>
+            </div>
+        </section>
+
+        <section class="services section" id="services">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <div>
+                        <p class="eyebrow dark"><span></span> What we do</p>
+                        <h2>Digital services,<br><em>without the limits.</em></h2>
+                    </div>
+                    <p>From the first sketch to launch and beyond, we bring strategy, design, and engineering together.</p>
                 </div>
 
-                <!-- App 1 -->
-                <div class="col-md-6 mb-4">
-                    <div class="card product-card" data-delay="400">
-                        <div class="position-relative">
-                            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1548&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top product-image" alt="Fit Tracker App">
-                            <span class="product-badge app-badge">APP</span>
+                <div class="service-grid">
+                    <article class="service-card reveal">
+                        <div class="card-number">01</div>
+                        <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <h3>Mobile development</h3>
+                        <p>Native and cross-platform applications with polished interfaces and reliable performance.</p>
+                        <ul><li>iOS & Android</li><li>Flutter</li><li>UI / UX design</li></ul>
+                    </article>
+                    <article class="service-card featured reveal" data-delay="100">
+                        <div class="card-number">02</div>
+                        <div class="service-icon"><i class="fa-solid fa-gamepad"></i></div>
+                        <h3>Game development</h3>
+                        <p>Engaging 2D and 3D experiences designed for mobile and desktop players.</p>
+                        <ul><li>Unity</li><li>Flutter Flame</li><li>Prototyping</li></ul>
+                    </article>
+                    <article class="service-card reveal" data-delay="200">
+                        <div class="card-number">03</div>
+                        <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Web development</h3>
+                        <p>Responsive, modern websites and web applications built for speed and conversion.</p>
+                        <ul><li>Frontend & backend</li><li>CMS solutions</li><li>E-commerce</li></ul>
+                    </article>
+                    <article class="service-card reveal">
+                        <div class="card-number">04</div>
+                        <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+                        <h3>Domains & hosting</h3>
+                        <p>Secure infrastructure, dependable hosting, and the support to keep everything online.</p>
+                        <ul><li>Domain management</li><li>Cloud hosting</li><li>SSL & email</li></ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats" aria-label="Company highlights">
+            <div class="container stats-grid">
+                <div class="stat reveal"><strong data-count="150">0</strong><span>Projects delivered</span></div>
+                <div class="stat reveal" data-delay="100"><strong data-count="85">0</strong><span>Happy clients</span></div>
+                <div class="stat reveal" data-delay="200"><strong data-count="12">0</strong><span>Years of experience</span></div>
+                <div class="stat reveal" data-delay="300"><strong data-count="20">0</strong><span>Team members</span></div>
+            </div>
+        </section>
+
+        <section class="approach section" id="approach">
+            <div class="container approach-grid">
+                <div class="approach-visual reveal">
+                    <div class="code-window">
+                        <div class="window-bar"><i></i><i></i><i></i><span>sdm-core / build</span></div>
+                        <div class="code-lines">
+                            <p><span>01</span><b>const</b> vision = <i>'your idea'</i>;</p>
+                            <p><span>02</span><b>const</b> team = <i>'SDM Core'</i>;</p>
+                            <p><span>03</span><b>function</b> build() {</p>
+                            <p><span>04</span>&nbsp;&nbsp;<em>return</em> create(vision, team);</p>
+                            <p><span>05</span>}</p>
                         </div>
-                        <div class="product-content">
-                            <h4 class="product-title">FitTracker Pro</h4>
-                            <p class="product-description">Comprehensive fitness app that tracks workouts, nutrition, and progress. Syncs with wearables and provides personalized plans.</p>
-                            <div class="product-meta">
-                                <span class="product-price">$4.99/month</span>
-                                <div class="product-rating">
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <span class="ms-1">4.8</span>
-                                </div>
-                            </div>
-                        </div>
+                        <div class="build-status"><span></span> Build successful <b>0.8s</b></div>
                     </div>
                 </div>
-
-                <!-- App 2 -->
-                <div class="col-md-6 mb-4">
-                    <div class="card product-card" data-delay="600">
-                        <div class="position-relative">
-                            <img src="https://images.unsplash.com/photo-1640920789307-1df7543f5828?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top product-image" alt="Money Manager App">
-                            <span class="product-badge app-badge">APP</span>
-                        </div>
-                        <div class="product-content">
-                            <h4 class="product-title">Money Manager</h4>
-                            <p class="product-description">Smart finance app that helps you track expenses, create budgets, and achieve financial goals with intuitive visual reports.</p>
-                            <div class="product-meta">
-                                <span class="product-price">Free (Premium $2.99)</span>
-                                <div class="product-rating">
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star-half-alt"></i>
-                                    <span class="ms-1">4.6</span>
-                                </div>
-                            </div>
-                        </div>
+                <div class="approach-copy reveal" data-delay="150">
+                    <p class="eyebrow dark"><span></span> The SDM difference</p>
+                    <h2>Built for impact.<br><em>Made to last.</em></h2>
+                    <p class="section-intro">We keep the process clear and the focus where it belongs: on a reliable experience for your users.</p>
+                    <div class="benefit">
+                        <div><i class="fa-solid fa-bolt"></i></div>
+                        <section><h3>High performance</h3><p>Optimized experiences that feel fast from the first interaction.</p></section>
+                    </div>
+                    <div class="benefit">
+                        <div><i class="fa-solid fa-shield-halved"></i></div>
+                        <section><h3>Secure by design</h3><p>Industry-standard practices protect your data and applications.</p></section>
+                    </div>
+                    <div class="benefit">
+                        <div><i class="fa-solid fa-arrows-rotate"></i></div>
+                        <section><h3>Continuous support</h3><p>Ongoing maintenance keeps your platform stable and ready to grow.</p></section>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Features Section -->
-    <section id="features" class="py-5">
-        <div class="container py-5">
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    <h2 class="section-title">Why Choose Us</h2>
-                    <p class="lead">We deliver exceptional digital products with a focus on quality, performance, and user experience.</p>
-
-                    <div class="d-flex mb-4">
-                        <div class="feature-icon">
-                            <i class="fas fa-bolt"></i>
-                        </div>
-                        <div class="ms-4">
-                            <h4>High Performance</h4>
-                            <p>Our applications are optimized for speed and efficiency, ensuring smooth user experiences.</p>
-                        </div>
-                    </div>
-
-                    <div class="d-flex mb-4">
-                        <div class="feature-icon">
-                            <i class="fas fa-shield-alt"></i>
-                        </div>
-                        <div class="ms-4">
-                            <h4>Secure Solutions</h4>
-                            <p>We implement industry-standard security practices to protect your data and applications.</p>
-                        </div>
-                    </div>
-
-                    <div class="d-flex mb-4">
-                        <div class="feature-icon">
-                            <i class="fas fa-sync"></i>
-                        </div>
-                        <div class="ms-4">
-                            <h4>Continuous Support</h4>
-                            <p>We provide ongoing maintenance and support to keep your applications running smoothly.</p>
-                        </div>
-                    </div>
+        <section class="cta" id="contact">
+            <div class="container cta-inner reveal">
+                <div>
+                    <p class="eyebrow"><span></span> Have a project in mind?</p>
+                    <h2>Let’s build something<br><em>remarkable.</em></h2>
                 </div>
-                <div class="col-lg-6">
-                    <div class="image-container mt-5 mt-lg-0 align-items-center">
-                        <img src="./assets/images/bg.svg" class="img-fluid" alt="Secure Solutions">
-                    </div>
-                </div>
+                <a class="button button-light" href="mailto:sdmcoreteam@gmail.com">Start a conversation <i class="fa-solid fa-arrow-right"></i></a>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- CTA Section -->
-    <section class="cta-section">
-        <div class="container text-center">
-            <h2 class="mb-4">Ready to Start Your Project?</h2>
-            <p class="lead mb-5">Let's work together to bring your ideas to life with our professional development services.</p>
-            <a href="#contact" class="btn btn-primary btn-lg">Get Free Consultation</a>
-        </div>
-    </section>
-
-    <!-- Contact Section 
-    <section id="contact" class="py-5">
-        <div class="container py-5">
-            <div class="row text-center mb-5">
-                <div class="col-lg-8 mx-auto">
-                    <h2 class="section-title d-inline-block mx-auto">Contact Us</h2>
-                    <p class="lead">Have a project in mind? Get in touch with our team today.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-8 mx-auto">
-                    <form>
-                        <div class="row g-3">
-                            <div class="col-md-6">
-                                <input type="text" class="form-control form-control-lg" placeholder="Your Name">
-                            </div>
-                            <div class="col-md-6">
-                                <input type="email" class="form-control form-control-lg" placeholder="Your Email">
-                            </div>
-                            <div class="col-12">
-                                <input type="text" class="form-control form-control-lg" placeholder="Subject">
-                            </div>
-                            <div class="col-12">
-                                <textarea class="form-control form-control-lg" rows="5" placeholder="Your Message"></textarea>
-                            </div>
-                            <div class="col-12">
-                                <button type="submit" class="btn btn-primary btn-lg w-100">Send Message</button>
-                            </div>
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
--->
-    <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="row">
-                <div class="col-12 col-lg-4 mb-4 mb-lg-0">
-                    <div class="text-center">
-                        <span>software development middleware core</span>
-                        <h3 class="text-white mb-4"><span class="fw-bold">SDM</span> CORE</h3>
-                    </div>
-                    <p>Transforming ideas into digital reality through innovative mobile apps, games, and web solutions.</p>
-                    <div class="social-links mt-4 text-center">
-                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
-                    </div>
-                </div>
-
-                <div class="col-6 col-lg-3 col-md-4 mb-4 mb-md-0">
-                    <h5 class="text-white mb-4">Services</h5>
-                    <ul class="list-unstyled">
-                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Mobile App Development</a></li>
-                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Game Development</a></li>
-                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Web Development</a></li>
-                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Domains</a></li>
-                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Web Hosting</a></li>
-                    </ul>
-                </div>
-                <div class="col-6 col-lg-2 col-md-4 mb-4 mb-md-0">
-                    <h5 class="text-white mb-4">Quick Links</h5>
-                    <ul class="list-unstyled">
-                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Home</a></li>
-                        <li class="mb-2"><a href="#services" class="text-white text-decoration-none">Services</a></li>
-                        <li class="mb-2"><a href="#features" class="text-white text-decoration-none">Features</a></li>
-                        <li class="mb-2"><a href="#products" class="text-white text-decoration-none">products</a></li>
-                        <li class="mb-2"><a href="#contact" class="text-white text-decoration-none">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="col-12 col-lg-3 col-md-4">
-                    <h5 class="text-white mb-4">Contact Info</h5>
-                    <ul class="list-unstyled">
-                        <li class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> 123 Tech Street, Digital City</li>
-                        <li class="mb-2"><i class="fas fa-phone me-2"></i> +964 (750) 403-0000</li>
-                        <li class="mb-2"><i class="fas fa-envelope me-2"></i> contact@sdmcore.com</li>
-                    </ul>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="#top"><img src="assets/images/logo2.png" alt=""><span>SDM <b>CORE</b></span></a>
+                <p>Software Development Models Team. Transforming ideas into dependable digital reality.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
                 </div>
             </div>
-            <hr class="my-4 bg-light">
-            <div class="row">
-                <div class="col-md-6 text-center text-md-start">
-                    <p class="mb-0">&copy; 2025 SDMCore. All rights reserved.</p>
-                </div>
-                <div class="col-md-6 text-center text-md-end">
-                    <p class="mb-0">Designed with <i class="fas fa-heart text-danger"></i> by SDMCore Team</p>
-                </div>
+            <div>
+                <h3>Services</h3>
+                <a href="#services">Mobile development</a>
+                <a href="#services">Game development</a>
+                <a href="#services">Web development</a>
+                <a href="#services">Hosting & domains</a>
             </div>
+            <div>
+                <h3>Explore</h3>
+                <a href="#top">Home</a>
+                <a href="#services">Services</a>
+                <a href="#approach">Why us</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p><i class="fa-solid fa-location-dot"></i><span>Duok, Iraq</span></p>
+                <p><i class="fa-solid fa-envelope"></i><a href="mailto:sdmcoreteam@gmail.com">sdmcoreteam@gmail.com</a></p>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 SDM Core. All rights reserved.</p>
+            <a href="#top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
         </div>
     </footer>
 
-    <!-- Scripts -->
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
-    <script src="./js/script.js"></script>
-
+    <script src="js/script.js"></script>
 </body>
-
 </html>
